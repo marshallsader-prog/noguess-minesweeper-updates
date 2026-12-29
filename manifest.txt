@@ -1,3 +1,3 @@
 version=1.0.2
 url=https://github.com/marshallsader-prog/noguess-minesweeper-updates/releases/download/v1.0.2/Minesweeper-update.zip
-sha256=caf6720d57832d555630ba4a240e5755a2fba3663384baab3520c5ef4098bb19
+sha256=d99200908e41a8621431d4d5d79f816e4ef03cfda6fa987825e233ae14409c0a
